@@ -1,0 +1,6 @@
+@CQRSDesginPattern_HostAddress = http://localhost:5087
+
+GET {{CQRSDesginPattern_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
